@@ -302,13 +302,13 @@
         /* Unique styling for each case */
         .case-card:nth-child(1) { border-color: var(--accent-red); }
         .case-card:nth-child(2) { 
-            border-color: var(--accent-yellow);
-            background: #FFFEF5;
+            border-color: var(--accent-red);
+            background: #FFF8F8;
         }
         .case-card:nth-child(3) { border-color: var(--accent-pink); }
         .case-card:nth-child(4) { 
-            border-color: var(--accent-red);
-            background: #FFF8F8;
+            border-color: var(--accent-yellow);
+            background: #FFFEF5;
         }
         .case-card:nth-child(5) { border-color: var(--accent-yellow); }
 
@@ -334,9 +334,9 @@
         }
 
         .case-card:nth-child(1) .case-number { color: var(--accent-red); }
-        .case-card:nth-child(2) .case-number { color: var(--accent-yellow); }
+        .case-card:nth-child(2) .case-number { color: var(--accent-red); }
         .case-card:nth-child(3) .case-number { color: var(--accent-pink); }
-        .case-card:nth-child(4) .case-number { color: var(--accent-red); }
+        .case-card:nth-child(4) .case-number { color: var(--accent-yellow); }
         .case-card:nth-child(5) .case-number { color: var(--accent-yellow); }
 
         .case-header-content {
@@ -359,8 +359,8 @@
             padding: 0.4rem 0.8rem;
         }
         .case-card:nth-child(2) .case-label { 
-            color: var(--primary);
-            background: var(--accent-yellow);
+            color: white;
+            background: var(--accent-red);
             padding: 0.4rem 0.8rem;
         }
         .case-card:nth-child(3) .case-label { 
@@ -369,8 +369,8 @@
             padding: 0.4rem 0.8rem;
         }
         .case-card:nth-child(4) .case-label { 
-            color: white;
-            background: var(--accent-red);
+            color: var(--primary);
+            background: var(--accent-yellow);
             padding: 0.4rem 0.8rem;
         }
         .case-card:nth-child(5) .case-label { 
@@ -426,7 +426,7 @@
         }
 
         .case-card.expanded .case-content {
-            max-height: 5000px;
+            max-height: 12000px;
         }
 
         .case-content-inner {
@@ -682,6 +682,32 @@
             border-bottom: none;
         }
 
+
+        /* Cases 6 and 7 */
+        .case-card:nth-child(6) { border-color: var(--accent-pink); background: #FFF8FB; }
+        .case-card:nth-child(7) { border-color: var(--accent-red); }
+        .case-card:nth-child(6) .case-number { color: var(--accent-pink); }
+        .case-card:nth-child(7) .case-number { color: var(--accent-red); }
+        .case-card:nth-child(6) .case-label { color: white; background: var(--accent-pink); padding: 0.4rem 0.8rem; }
+        .case-card:nth-child(7) .case-label { color: white; background: var(--accent-red); padding: 0.4rem 0.8rem; }
+
+        /* About */
+        #about { background: var(--bg-alt); }
+        .about-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; max-width: 880px; }
+        .about-grid p { font-size: 1.15rem; line-height: 1.8; }
+        .about-grid p.about-lead { font-size: 1.45rem; font-weight: 600; line-height: 1.6; }
+        .about-credentials { border-left: 6px solid var(--accent-red); padding-left: 2rem; }
+
+        /* Client blocks */
+        .client-block-intro { font-size: 1.1rem; margin-bottom: 3rem; max-width: 760px; }
+        .brand-cat { margin-bottom: 2.5rem; }
+        .brand-cat h4 { font-family: 'Archivo Black', sans-serif; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 1.2rem; padding-bottom: 0.5rem; border-bottom: 3px solid var(--accent-yellow); display: inline-block; }
+        .brand-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.2rem; }
+        .brand-item { background: white; border: 2px solid var(--primary); padding: 1.2rem 1.4rem; }
+        .brand-item strong { font-family: 'Archivo Black', sans-serif; text-transform: uppercase; font-size: 1rem; }
+        .brand-item span { display: block; font-size: 0.92rem; line-height: 1.5; margin-top: 0.4rem; }
+        .brand-item em { font-style: normal; font-weight: 700; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+
         /* Responsive */
         @media (max-width: 968px) {
             nav ul {
@@ -714,6 +740,11 @@
             .btn {
                 text-align: center;
             }
+
+            /* Video grids responsive */
+            .case-content div[style*="grid-template-columns: 1fr 1fr"] {
+                grid-template-columns: 1fr !important;
+            }
         }
 
         /* Smooth scroll */
@@ -728,8 +759,9 @@
         <div class="container">
             <a href="#hero" class="logo">OB</a>
             <ul>
+                <li><a href="#about">About</a></li>
                 <li><a href="#work">Work</a></li>
-                <li><a href="#clients">Clients</a></li>
+                <li><a href="#clients">Brands</a></li>
                 <li><a href="#teaching">Teaching</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -740,26 +772,26 @@
     <section id="hero">
         <div class="container">
             <div class="hero-content">
-                <div class="hero-eyebrow">Strategic Marketing Leader</div>
+                <div class="hero-eyebrow">Brand &amp; Marketing Strategist</div>
                 <h1 class="hero-title">ORNELA<br>BORRELLO</h1>
-                <p class="hero-subtitle">15+ years driving brand strategy, go-to-market planning, and marketing transformation for B2B technology companies, SaaS platforms, and impact organizations.</p>
-                
+                <p class="hero-subtitle">Eighteen years building and rebuilding brands across thirteen industries &mdash; brand strategy, go-to-market and marketing leadership, from early-stage startups to multi-brand groups.</p>
+
                 <div class="stats-grid">
                     <div class="stat">
-                        <span class="stat-number">15+</span>
+                        <span class="stat-number">18</span>
                         <span class="stat-label">Years</span>
                     </div>
                     <div class="stat">
-                        <span class="stat-number">50+</span>
-                        <span class="stat-label">Projects</span>
+                        <span class="stat-number">18</span>
+                        <span class="stat-label">Brands built &amp; rebuilt</span>
                     </div>
                     <div class="stat">
-                        <span class="stat-number">6</span>
-                        <span class="stat-label">Awards</span>
+                        <span class="stat-number">5+1</span>
+                        <span class="stat-label">Awards + intl. grant</span>
                     </div>
                     <div class="stat">
                         <span class="stat-number">2018</span>
-                        <span class="stat-label">AI Since</span>
+                        <span class="stat-label">AI since</span>
                     </div>
                 </div>
 
@@ -778,22 +810,41 @@
                         <p>Launch planning, market entry, channel strategy</p>
                     </div>
                     <div class="spec-item">
-                        <h4>AI-Powered Ops</h4>
-                        <p>Marketing automation, workflow optimization</p>
+                        <h4>Conversational AI</h4>
+                        <p>Conversation flow design, model training, agent creation &mdash; since 2018</p>
                     </div>
                     <div class="spec-item">
-                        <h4>B2B SaaS</h4>
-                        <p>Product marketing, technical content</p>
+                        <h4>Marketing Operations</h4>
+                        <p>Automation, documented process, team enablement</p>
                     </div>
                     <div class="spec-item">
-                        <h4>Fractional CMO</h4>
-                        <p>Strategic leadership, team building</p>
+                        <h4>Marketing Leadership</h4>
+                        <p>Function building, budget ownership, mentorship</p>
                     </div>
                     <div class="spec-item">
                         <h4>Social Impact</h4>
                         <p>Award-winning campaigns</p>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>ABOUT</h2>
+            </div>
+
+            <div class="about-grid">
+                <p class="about-lead">I didn't come to marketing from marketing. I trained as a political scientist, started out at a decision consultancy (Tandem, 2008&ndash;2009), and spent three years advising on public communications inside the City of Buenos Aires government (2009&ndash;2012) &mdash; where every message has several audiences at once and none of them is optional. I learned marketing afterwards, by doing it, from communications outward.</p>
+
+                <p>That's not a gap I work around; it's how I read companies. Organizations behave like political systems: there are interests, there are alliances, and there's a story people tell themselves about what's happening. Most of the problems I get handed aren't marketing problems yet.</p>
+
+                <p>What I get hired for is the translation. I can sit with a founder, a CTO or a sales director, speak their language, and show them that what's going wrong has a cause, a name and a solution.</p>
+
+                <p class="about-credentials">Eighteen years in: 18 brands built or rebuilt from the ground up, marketing led across a four-brand group in the US, enterprise demand generation across LATAM, conversational AI since 2018 &mdash; and a micromaster in behavioural science underway, which is roughly where this started.</p>
             </div>
         </div>
     </section>
@@ -805,12 +856,309 @@
                 <h2>FEATURED WORK</h2>
                 <p class="section-subtitle">Click each project to explore the full story.</p>
             </div>
-            
+
             <div class="case-grid">
-                <!-- Case 1: Sequence -->
+                <!-- Case 1: ALUMUS HEALTHCARE -->
                 <div class="case-card" data-case="1">
                     <div class="case-header" onclick="toggleCase(1)">
                         <div class="case-number">01</div>
+                        <div class="case-header-content">
+                            <span class="case-label">HEALTHCARE · US · APR&ndash;NOV 2026</span>
+                            <h3 class="case-title">ALUMUS HEALTHCARE</h3>
+                            <p class="case-role">Marketing Director</p>
+                            <div class="case-tags">
+                                <span class="tag">Multi-Brand</span>
+                                <span class="tag">US Market</span>
+                                <span class="tag">Team Restructure</span>
+                            </div>
+                        </div>
+                        <div class="case-expand-icon">+</div>
+                    </div>
+                    <div class="case-content">
+                        <div class="case-content-inner">
+                            <p><strong>Multi-brand healthcare group operating in the US.</strong> Led the marketing function across four brands, from media investment to brand creation.</p>
+
+                            <h4>The Challenge</h4>
+                            <p>Four brands sharing one marketing function, with paid media as the main growth lever and no unified process behind it.</p>
+
+                            <h4>My Approach</h4>
+                            <ul>
+                                <li>Owned paid media investment of up to USD 50K/month across four brands &mdash; channel allocation decided in-house, execution through vendors</li>
+                                <li>Restructured the marketing team around the four-brand architecture</li>
+                                <li>Implemented automation and documented processes for the team</li>
+                                <li>Created Alant&eacute; from scratch: brand design and website launch</li>
+                            </ul>
+
+                            <h4>Results</h4>
+                            <ul>
+                                <li>&#10003; 15%+ reduction in paid media cost</li>
+                                <li>&#10003; Four brands operating under one marketing function</li>
+                                <li>&#10003; New brand designed and launched, site live</li>
+                                <li>&#10003; Team restructured with processes and automation in place</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case 2: TECSOL -->
+                <div class="case-card" data-case="2">
+                    <div class="case-header" onclick="toggleCase(2)">
+                        <div class="case-number">02</div>
+                        <div class="case-header-content">
+                            <span class="case-label">B2B TECH · 2017-2023</span>
+                            <h3 class="case-title">TECSOL</h3>
+                            <p class="case-role">Fractional CMO &amp; Strategic Advisor</p>
+                            <div class="case-tags">
+                                <span class="tag">6-Year Partnership</span>
+                                <span class="tag">Team Building</span>
+                            </div>
+                        </div>
+                        <div class="case-expand-icon">+</div>
+                    </div>
+                    <div class="case-content">
+                        <div class="case-content-inner">
+                            <p><strong>B2B tech consultancy: Database Management, Oracle, IT Talent Solutions.</strong> Transform "Gast&oacute;n's consultancy" (founder's personal brand) into a recognized corporate brand, Tecsol.</p>
+
+                            <h4>6-Year Evolution</h4>
+
+                            <p><strong>Phase 1 (2017) &mdash; Brand Foundation:</strong> Strategic coaching with founder, brand refresh, website development.</p>
+
+                            <p><strong>Phase 2 (2018-2020) &mdash; Fractional CMO:</strong> Developed strategic marketing plan, mentored junior marketing manager, strategic meetings with founder + department heads.</p>
+
+                            <p><strong>Phase 3 (2020-2021) &mdash; Talent Architect:</strong> Recruited marketing managers when team members departed. Built marketing function with increasing expertise.</p>
+
+                            <p><strong>Phase 4 (2021-2023) &mdash; Strategic Advisor:</strong> Marketing area consolidated and mature. Team operating independently. Brand identity rebuilt in 2023.</p>
+
+                            <h4>Results</h4>
+                            <ul>
+                                <li>&#10003; <strong>The brand outgrew the founder:</strong> Gast&oacute;n was away for three months and sales, client service and delivery carried on unchanged</li>
+                                <li>&#10003; 6-year trusted advisor relationship</li>
+                                <li>&#10003; Built a sustainable marketing function from zero</li>
+                                <li>&#10003; Marketing team operating autonomously by engagement end</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case 3: ACHILLES -->
+                <div class="case-card" data-case="3">
+                    <div class="case-header" onclick="toggleCase(3)">
+                        <div class="case-number">03</div>
+                        <div class="case-header-content">
+                            <span class="case-label">ENTERPRISE B2B · 2012-2016</span>
+                            <h3 class="case-title">ACHILLES</h3>
+                            <p class="case-role">Marketing Manager, Argentina &rarr; Marketing Manager, LATAM</p>
+                            <div class="case-tags">
+                                <span class="tag">Enterprise</span>
+                                <span class="tag">LATAM Expansion</span>
+                                <span class="tag">Demand Gen</span>
+                            </div>
+                        </div>
+                        <div class="case-expand-icon">+</div>
+                    </div>
+                    <div class="case-content">
+                        <div class="case-content-inner">
+                            <p><strong>Global supply chain risk platform:</strong> verified supplier and contractor intelligence for organizations running complex supply chains, with industrial enterprise clients across the region. Four years inside an established international company &mdash; started with Argentina, promoted to the regional marketing function.</p>
+
+                            <h4>The Challenge</h4>
+                            <p>Build demand for an enterprise platform with long sales cycles, technical buyers and a category the market didn't have a name for yet &mdash; first locally, then across the region.</p>
+
+                            <h4>My Approach</h4>
+                            <ul>
+                                <li>Designed and ran the marketing plan for Argentina, then for LATAM</li>
+                                <li>Coordinated the regional marketing team and owned the regional budget</li>
+                                <li>Built lead generation: campaigns, sales enablement materials, commercial proposals</li>
+                                <li>Managed CRM and marketing-assisted pipeline</li>
+                                <li>Ran external communications, content and institutional channels</li>
+                            </ul>
+
+                            <h4>Results</h4>
+                            <ul>
+                                <li>&#10003; A marketing-generated lead became the company's largest client in LATAM &mdash; Mexico's state oil company</li>
+                                <li>&#10003; That account enabled the opening of the Mexico office</li>
+                                <li>&#10003; Promoted from country to regional marketing leadership</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case 4: FENA -->
+                <div class="case-card" data-case="4">
+                    <div class="case-header" onclick="toggleCase(4)">
+                        <div class="case-number">04</div>
+                        <div class="case-header-content">
+                            <span class="case-label">SOCIAL IMPACT · 2019-2021</span>
+                            <h3 class="case-title">FENA</h3>
+                            <p class="case-role">Communication &amp; ICT Coordinator</p>
+                            <div class="case-tags">
+                                <span class="tag">&#127942; Grand Prix</span>
+                                <span class="tag">Gov Tech</span>
+                                <span class="tag">Crisis Response</span>
+                            </div>
+                        </div>
+                        <div class="case-expand-icon">+</div>
+                    </div>
+                    <div class="case-content">
+                        <div class="case-content-inner">
+                            <p><strong>Gender violence prevention organization.</strong> Led communications and digital transformation during the COVID-19 pandemic, when domestic violence spiked and support networks collapsed. Developed two major initiatives: an award-winning awareness campaign and a comprehensive digital inclusion program.</p>
+
+                            <h4>Project 1: "Hits que Duelen" Campaign &#127942;</h4>
+                            <p>Award-winning campaign co-created with Isobar. Popular song lyrics with misogynistic content presented as fake news headlines, making invisible cultural violence visible.</p>
+
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin: 2rem 0;">
+                                <a href="https://www.youtube.com/watch?v=R19_NEx0K24" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
+                                    <img src="https://img.youtube.com/vi/R19_NEx0K24/maxresdefault.jpg" alt="🏆 AWARD PRESENTATION" style="width: 100%; display: block;" onerror="this.src='https://img.youtube.com/vi/R19_NEx0K24/hqdefault.jpg'">
+                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(255,0,0,0.9); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                                        <div style="width: 0; height: 0; border-left: 20px solid white; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px;"></div>
+                                    </div>
+                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1rem; font-size: 0.95rem; font-weight: 700;">🏆 AWARD PRESENTATION</div>
+                                </a>
+
+                                <a href="https://www.youtube.com/watch?v=0cG_EAFqHSo" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
+                                    <img src="https://img.youtube.com/vi/0cG_EAFqHSo/maxresdefault.jpg" alt="▶ ORIGINAL CAMPAIGN" style="width: 100%; display: block;" onerror="this.src='https://img.youtube.com/vi/0cG_EAFqHSo/hqdefault.jpg'">
+                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(255,0,0,0.9); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                                        <div style="width: 0; height: 0; border-left: 20px solid white; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px;"></div>
+                                    </div>
+                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1rem; font-size: 0.95rem; font-weight: 700;">▶ ORIGINAL CAMPAIGN</div>
+                                </a>
+                            </div>
+
+                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin: 0 0 2rem 0;">
+                                <a href="https://www.instagram.com/p/CMKUF2WBvNc/" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
+                                    <img src="images/fena/campaign-video-1.png" alt="▶ CAMPAIGN VIDEO 1" style="width: 100%; display: block;">
+                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(255,0,0,0.9); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                                        <div style="width: 0; height: 0; border-left: 20px solid white; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px;"></div>
+                                    </div>
+                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1rem; font-size: 0.95rem; font-weight: 700;">▶ CAMPAIGN VIDEO 1</div>
+                                </a>
+
+                                <a href="https://www.instagram.com/p/CMKXz6IAk34/" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
+                                    <img src="images/fena/campaign-video-2.png" alt="▶ CAMPAIGN VIDEO 2" style="width: 100%; display: block;">
+                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(255,0,0,0.9); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                                        <div style="width: 0; height: 0; border-left: 20px solid white; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px;"></div>
+                                    </div>
+                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1rem; font-size: 0.95rem; font-weight: 700;">▶ CAMPAIGN VIDEO 2</div>
+                                </a>
+
+                                <a href="https://www.instagram.com/p/CMNeII7AZ0V/" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
+                                    <img src="images/fena/campaign-video-3.png" alt="▶ CAMPAIGN VIDEO 3" style="width: 100%; display: block;">
+                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(255,0,0,0.9); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                                        <div style="width: 0; height: 0; border-left: 20px solid white; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px;"></div>
+                                    </div>
+                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1rem; font-size: 0.95rem; font-weight: 700;">▶ CAMPAIGN VIDEO 3</div>
+                                </a>
+                            </div>
+
+                            <p><strong>Awards:</strong></p>
+                            <ul>
+                                <li>&#127942; Grand Prix &mdash; Echo Latam</li>
+                                <li>&#129351; 2x Gold &mdash; Echo Latam (Best Creative + Best Social Good)</li>
+                                <li>&#129352; Silver &mdash; Premio Obrar (Argentine Advertising Council)</li>
+                                <li>&#129352; Silver &mdash; +Digital Awards (Gender Equality)</li>
+                            </ul>
+
+                            <h4>Project 2: Digital Inclusion Program</h4>
+                            <p>Comprehensive digital inclusion initiative during the pandemic. Weekly virtual workshops teaching digital skills to at-risk women during lockdown, including the development of an anonymous chatbot for crisis support. Secured the IberCultura Viva international grant.</p>
+
+                            <div style="margin: 2rem 0;">
+                                <a href="https://youtu.be/iHfbXXfZr-A" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
+                                    <img src="https://img.youtube.com/vi/iHfbXXfZr-A/maxresdefault.jpg" alt="🎬 DOCUMENTARY: Digital Inclusion Program" style="width: 100%; display: block;" onerror="this.src='https://img.youtube.com/vi/iHfbXXfZr-A/hqdefault.jpg'">
+                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 80px; height: 56px; background: rgba(255,0,0,0.9); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                                        <div style="width: 0; height: 0; border-left: 24px solid white; border-top: 14px solid transparent; border-bottom: 14px solid transparent; margin-left: 4px;"></div>
+                                    </div>
+                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1.2rem; font-size: 1rem; font-weight: 700;">🎬 DOCUMENTARY: Digital Inclusion Program</div>
+                                </a>
+                            </div>
+
+                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
+                                <a href="https://www.instagram.com/p/CTiRoUjAkHg/" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
+                                    <img src="images/fena/program-highlights.png" alt="▶ PROGRAM HIGHLIGHTS" style="width: 100%; display: block;">
+                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(255,0,0,0.9); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                                        <div style="width: 0; height: 0; border-left: 20px solid white; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px;"></div>
+                                    </div>
+                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1rem; font-size: 0.95rem; font-weight: 700;">▶ PROGRAM HIGHLIGHTS</div>
+                                </a>
+                                <a href="https://www.instagram.com/p/CYIL71ZK2kp/" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
+                                    <img src="images/fena/workshop-sessions.png" alt="▶ WORKSHOP SESSIONS" style="width: 100%; display: block;">
+                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(255,0,0,0.9); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                                        <div style="width: 0; height: 0; border-left: 20px solid white; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px;"></div>
+                                    </div>
+                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1rem; font-size: 0.95rem; font-weight: 700;">▶ WORKSHOP SESSIONS</div>
+                                </a>
+                            </div>
+
+                            <p><strong>Program Components:</strong></p>
+                            <ul>
+                                <li><strong>Virtual Training Workshops:</strong> Weekly sessions teaching essential digital skills to women in vulnerable situations</li>
+                                <li><strong>Gender Violence Prevention Chatbot:</strong> Anonymous, traceless chatbot providing crisis information, legal rights and support resources during lockdown</li>
+                                <li><strong>Community Building:</strong> Created safe digital spaces for peer support and learning</li>
+                            </ul>
+
+                            <p><strong>Results:</strong></p>
+                            <ul>
+                                <li>&#10003; IberCultura Viva international grant secured</li>
+                                <li>&#10003; Government adoption: a municipality in C&oacute;rdoba implemented the chatbot</li>
+                                <li>&#10003; Beta tested with 100 users</li>
+                                <li>&#10003; Life-saving digital tools with anonymous access during crisis</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case 5: CHAT-TONIC -->
+                <div class="case-card" data-case="5">
+                    <div class="case-header" onclick="toggleCase(5)">
+                        <div class="case-number">05</div>
+                        <div class="case-header-content">
+                            <span class="case-label">B2B TECH · 2018-2022</span>
+                            <h3 class="case-title">CHAT-TONIC</h3>
+                            <p class="case-role">Strategic Consultant &amp; Product UX</p>
+                            <div class="case-tags">
+                                <span class="tag">AI Pioneer 2018</span>
+                                <span class="tag">Enterprise</span>
+                                <span class="tag">BID Featured</span>
+                            </div>
+                        </div>
+                        <div class="case-expand-icon">+</div>
+                    </div>
+                    <div class="case-content">
+                        <div class="case-content-inner">
+                            <p><strong>Conversational AI platform for enterprise chatbots.</strong> The early days of conversational AI (2018, pre-ChatGPT). Enterprise clients: Western Union, Prisma, Clar&iacute;n, government entities.</p>
+
+                            <h4>Phase 1 &mdash; Brand &amp; Operations</h4>
+                            <ul>
+                                <li>Complete rebrand: naming, visual identity, website</li>
+                                <li>HubSpot implementation (sales + marketing modules)</li>
+                                <li>Case study development across industries</li>
+                            </ul>
+
+                            <h4>Phase 2 &mdash; Product &amp; UX</h4>
+                            <ul>
+                                <li>Conversation flow design, model training and agent creation for complex enterprise bots</li>
+                                <li>Deep-dive into conversational AI and LLM architecture</li>
+                                <li>Client-facing "UX expert" in enterprise pitches</li>
+                            </ul>
+
+                            <h4>Phase 3 &mdash; Social Impact</h4>
+                            <ul>
+                                <li>COVID Information Bot: free public health tool</li>
+                                <li>FENA Gender Violence Bot: anonymous crisis access</li>
+                            </ul>
+
+                            <h4>Results</h4>
+                            <ul>
+                                <li>&#10003; Working in conversational AI from 2018, five years before mainstream adoption</li>
+                                <li>&#10003; Secured major enterprise clients (Western Union, Prisma, Clar&iacute;n)</li>
+                                <li>&#10003; Featured in the IDB (BID) podcast on AI and LLMs</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case 6: SEQUENCE -->
+                <div class="case-card" data-case="6">
+                    <div class="case-header" onclick="toggleCase(6)">
+                        <div class="case-number">06</div>
                         <div class="case-header-content">
                             <span class="case-label">B2B SAAS · 2024-2025</span>
                             <h3 class="case-title">SEQUENCE</h3>
@@ -825,251 +1173,34 @@
                     </div>
                     <div class="case-content">
                         <div class="case-content-inner">
-                            <p><strong>AI-powered video communication platform for global teams.</strong> First marketing hire at pre-launch startup, building complete marketing function from zero with minimal budget.</p>
-                            
+                            <p><strong>AI-powered video communication platform for global teams.</strong> First marketing hire at a pre-launch startup, building the complete marketing function from zero with minimal budget.</p>
+
                             <h4>The Challenge</h4>
-                            <p>Build marketing operations from scratch with limited resources. Maintain brand consistency while product evolved rapidly. Enable small team to produce enterprise-level output.</p>
-                            
+                            <p>Build marketing operations from scratch with limited resources. Maintain brand consistency while the product evolved rapidly. Enable a small team to produce enterprise-level output.</p>
+
                             <h4>My Approach</h4>
                             <ul>
                                 <li>Built complete brand architecture: value proposition, buyer personas, visual identity</li>
-                                <li>Implemented AI-powered marketing automation stack (Claude, ChatGPT, Perplexity, Midjourney)</li>
+                                <li>Built an AI-assisted content and research workflow</li>
                                 <li>Created technical marketing assets: in-app messaging, API documentation, developer content</li>
-                                <li>Established data infrastructure: dashboards, attribution frameworks, KPIs</li>
+                                <li>Designed the first-year attribution model, dashboards and KPI framework ahead of launch</li>
                             </ul>
-                            
+
                             <h4>Results</h4>
                             <ul>
-                                <li>✓ Complete marketing function built from ground zero</li>
-                                <li>✓ High output through automation (content, email, onboarding, lead gen)</li>
-                                <li>✓ Launch-ready infrastructure with minimal costs</li>
-                                <li>✓ Brand consistency maintained despite product evolution</li>
+                                <li>&#10003; Complete marketing function built from ground zero</li>
+                                <li>&#10003; High output through automation (content, email, onboarding)</li>
+                                <li>&#10003; Launch-ready infrastructure with minimal costs</li>
+                                <li>&#10003; Brand consistency maintained despite product evolution</li>
                             </ul>
                         </div>
                     </div>
                 </div>
 
-                <!-- Case 2: FENA -->
-                <div class="case-card" data-case="2">
-                    <div class="case-header" onclick="toggleCase(2)">
-                        <div class="case-number">02</div>
-                        <div class="case-header-content">
-                            <span class="case-label">SOCIAL IMPACT · 2019-2021</span>
-                            <h3 class="case-title">FENA</h3>
-                            <p class="case-role">Communication & ICT Coordinator</p>
-                            <div class="case-tags">
-                                <span class="tag">🏆 Grand Prix</span>
-                                <span class="tag">Gov Tech</span>
-                                <span class="tag">Crisis Response</span>
-                            </div>
-                        </div>
-                        <div class="case-expand-icon">+</div>
-                    </div>
-                    <div class="case-content">
-                        <div class="case-content-inner">
-                            <p><strong>Gender violence prevention organization.</strong> Led communications and digital transformation during COVID-19 pandemic when domestic violence spiked and support networks collapsed.</p>
-                            
-                            <h4>Project 1: "Hits que Duelen" Campaign 🏆</h4>
-                            <p>Award-winning campaign co-created with Isobar. Popular song lyrics with misogynistic content presented as fake news headlines, making invisible cultural violence visible.</p>
-
-                            <!-- Campaign Videos Grid - ALL CLICKABLE -->
-                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
-                                <!-- Award Presentation -->
-                                <a href="https://www.youtube.com/watch?v=R19_NEx0K24" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
-                                    <img src="https://img.youtube.com/vi/R19_NEx0K24/maxresdefault.jpg" alt="Award Presentation" style="width: 100%; display: block;" onerror="this.src='https://img.youtube.com/vi/R19_NEx0K24/hqdefault.jpg'">
-                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(255,0,0,0.9); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
-                                        <div style="width: 0; height: 0; border-left: 20px solid white; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px;"></div>
-                                    </div>
-                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1rem; font-size: 0.95rem; font-weight: 700;">🏆 AWARD PRESENTATION</div>
-                                </a>
-
-                                <!-- Original Campaign -->
-                                <a href="https://www.youtube.com/watch?v=0cG_EAFqHSo" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
-                                    <img src="https://img.youtube.com/vi/0cG_EAFqHSo/maxresdefault.jpg" alt="Original Campaign" style="width: 100%; display: block;" onerror="this.src='https://img.youtube.com/vi/0cG_EAFqHSo/hqdefault.jpg'">
-                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(255,0,0,0.9); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
-                                        <div style="width: 0; height: 0; border-left: 20px solid white; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px;"></div>
-                                    </div>
-                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1rem; font-size: 0.95rem; font-weight: 700;">▶ ORIGINAL CAMPAIGN</div>
-                                </a>
-
-                                <!-- Instagram Videos with Local Thumbnails -->
-                                <a href="https://www.instagram.com/p/CMKUF2WBvNc/" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
-                                    <img src="images/fena/campaign-video-1.png" alt="Campaign Video 1" style="width: 100%; display: block;">
-                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(255,0,0,0.9); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
-                                        <div style="width: 0; height: 0; border-left: 20px solid white; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px;"></div>
-                                    </div>
-                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1rem; font-size: 0.95rem; font-weight: 700;">▶ CAMPAIGN VIDEO 1</div>
-                                </a>
-
-                                <a href="https://www.instagram.com/p/CMKXz6IAk34/" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
-                                    <img src="images/fena/campaign-video-2.png" alt="Campaign Video 2" style="width: 100%; display: block;">
-                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(255,0,0,0.9); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
-                                        <div style="width: 0; height: 0; border-left: 20px solid white; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px;"></div>
-                                    </div>
-                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1rem; font-size: 0.95rem; font-weight: 700;">▶ CAMPAIGN VIDEO 2</div>
-                                </a>
-
-                                <a href="https://www.instagram.com/p/CMNeII7AZ0V/" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
-                                    <img src="images/fena/campaign-video-3.png" alt="Campaign Video 3" style="width: 100%; display: block;">
-                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(255,0,0,0.9); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
-                                        <div style="width: 0; height: 0; border-left: 20px solid white; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px;"></div>
-                                    </div>
-                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1rem; font-size: 0.95rem; font-weight: 700;">▶ CAMPAIGN VIDEO 3</div>
-                                </a>
-                            </div>
-                            
-                            <p><strong>Awards:</strong></p>
-                            <ul>
-                                <li>🏆 Grand Prix - Echo Latam</li>
-                                <li>🥇 2x Gold - Echo Latam (Best Creative + Best Social Good)</li>
-                                <li>🥈 Silver - Premio Obrar (Argentine Advertising Council)</li>
-                                <li>🥈 Silver - +Digital Awards (Gender Equality)</li>
-                            </ul>
-
-                            <h4>Project 2: Digital Inclusion Program</h4>
-                            <p>Weekly virtual workshops teaching digital skills to at-risk women during lockdown. Secured IberCultura Viva international grant.</p>
-
-                            <!-- Documentary Video - Clickable -->
-                            <div style="margin: 2rem 0;">
-                                <a href="https://youtu.be/iHfbXXfZr-A" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
-                                    <img src="https://img.youtube.com/vi/iHfbXXfZr-A/maxresdefault.jpg" alt="Digital Inclusion Documentary" style="width: 100%; display: block;" onerror="this.src='https://img.youtube.com/vi/iHfbXXfZr-A/hqdefault.jpg'">
-                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 80px; height: 56px; background: rgba(255,0,0,0.9); border-radius: 10px; display: flex; align-items: center; justify-content: center;">
-                                        <div style="width: 0; height: 0; border-left: 24px solid white; border-top: 14px solid transparent; border-bottom: 14px solid transparent; margin-left: 5px;"></div>
-                                    </div>
-                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1.2rem; font-size: 1rem; font-weight: 700;">🎬 DOCUMENTARY: Digital Inclusion Program</div>
-                                </a>
-                            </div>
-
-                            <!-- Instagram Posts Grid with Real Thumbnails -->
-                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
-                                <a href="https://www.instagram.com/p/CTiRoUjAkHg/" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
-                                    <img src="images/fena/program-highlights.png" alt="Program Highlights" style="width: 100%; display: block;">
-                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(255,0,0,0.9); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
-                                        <div style="width: 0; height: 0; border-left: 20px solid white; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px;"></div>
-                                    </div>
-                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1rem; font-size: 0.95rem; font-weight: 700;">▶ PROGRAM HIGHLIGHTS</div>
-                                </a>
-                                <a href="https://www.instagram.com/p/CYIL71ZK2kp/" target="_blank" rel="noopener" style="text-decoration: none; border: 3px solid var(--accent-yellow); overflow: hidden; display: block; position: relative; background: #000;">
-                                    <img src="images/fena/workshop-sessions.png" alt="Workshop Sessions" style="width: 100%; display: block;">
-                                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(255,0,0,0.9); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
-                                        <div style="width: 0; height: 0; border-left: 20px solid white; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px;"></div>
-                                    </div>
-                                    <div style="background: rgba(0,0,0,0.9); color: white; padding: 1rem; font-size: 0.95rem; font-weight: 700;">▶ WORKSHOP SESSIONS</div>
-                                </a>
-                            </div>
-
-                            <!-- Photo Gallery Placeholder -->
-                            <div style="background: var(--bg-alt); border: 2px dashed rgba(0,0,0,0.2); padding: 2rem; text-align: center; margin: 2rem 0;">
-                                <p style="color: var(--text-light); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; margin: 0;">
-                                    📸 Workshop photos gallery (10 photos) - Add images here
-                                </p>
-                            </div>
-
-                            <h4>Project 3: Gender Violence Prevention Chatbot</h4>
-                            <p>Built anonymous, traceless chatbot providing crisis information, legal rights, and support resources during lockdown.</p>
-                            <ul>
-                                <li>✓ Government adoption: Municipality in Córdoba implemented chatbot</li>
-                                <li>✓ Beta tested with 100 users</li>
-                                <li>✓ Life-saving tool with anonymous access</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Case 3: ChatTonic -->
-                <div class="case-card" data-case="3">
-                    <div class="case-header" onclick="toggleCase(3)">
-                        <div class="case-number">03</div>
-                        <div class="case-header-content">
-                            <span class="case-label">B2B TECH · 2018-PRESENT</span>
-                            <h3 class="case-title">CHATTONIC</h3>
-                            <p class="case-role">Strategic Consultant & Product UX</p>
-                            <div class="case-tags">
-                                <span class="tag">AI Pioneer 2018</span>
-                                <span class="tag">Enterprise</span>
-                                <span class="tag">BID Featured</span>
-                            </div>
-                        </div>
-                        <div class="case-expand-icon">+</div>
-                    </div>
-                    <div class="case-content">
-                        <div class="case-content-inner">
-                            <p><strong>Conversational AI platform for enterprise chatbots.</strong> Early days of conversational AI (2018 - pre-ChatGPT era). Enterprise clients: Western Union, Prisma, Clarín, government entities.</p>
-                            
-                            <h4>Phase 1 - Brand & Operations</h4>
-                            <ul>
-                                <li>Complete rebrand: naming, visual identity, website</li>
-                                <li>HubSpot implementation (sales + marketing modules)</li>
-                                <li>Case study development across industries</li>
-                            </ul>
-
-                            <h4>Phase 2 - Product & UX</h4>
-                            <ul>
-                                <li>Deep-dive into conversational AI and LLM architecture</li>
-                                <li>Designed conversational UX for complex enterprise chatbots</li>
-                                <li>Client-facing "UX expert" in enterprise pitches</li>
-                            </ul>
-
-                            <h4>Phase 3 - Social Impact</h4>
-                            <ul>
-                                <li>COVID Information Bot: Free public health tool</li>
-                                <li>FENA Gender Violence Bot: Anonymous crisis access</li>
-                            </ul>
-                            
-                            <h4>Results</h4>
-                            <ul>
-                                <li>✓ Mastered LLM/conversational AI in 2018 (5 years before mainstream)</li>
-                                <li>✓ Secured major enterprise clients (Western Union, Prisma, Clarín)</li>
-                                <li>✓ Featured in BID podcast on AI/LLM</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Case 4: Tecsol -->
-                <div class="case-card" data-case="4">
-                    <div class="case-header" onclick="toggleCase(4)">
-                        <div class="case-number">04</div>
-                        <div class="case-header-content">
-                            <span class="case-label">B2B TECH · 2017-2023</span>
-                            <h3 class="case-title">TECSOL</h3>
-                            <p class="case-role">Fractional CMO & Strategic Advisor</p>
-                            <div class="case-tags">
-                                <span class="tag">6-Year Partnership</span>
-                                <span class="tag">Team Building</span>
-                            </div>
-                        </div>
-                        <div class="case-expand-icon">+</div>
-                    </div>
-                    <div class="case-content">
-                        <div class="case-content-inner">
-                            <p><strong>B2B tech consultancy: Database Management, Oracle, IT Talent Solutions.</strong> Transform "Gastón's consultancy" (founder's personal brand) into recognized corporate brand "Tecsol."</p>
-                            
-                            <h4>6-Year Evolution</h4>
-                            
-                            <p><strong>Phase 1 (2017) - Brand Foundation:</strong> Strategic coaching with founder, brand refresh, website development.</p>
-
-                            <p><strong>Phase 2 (2018-2020) - Fractional CMO:</strong> Developed strategic marketing plan, mentored junior marketing manager, strategic meetings with founder + department heads.</p>
-
-                            <p><strong>Phase 3 (2020-2021) - Talent Architect:</strong> Recruited marketing managers when team members departed. Built marketing function with increasing expertise.</p>
-
-                            <p><strong>Phase 4 (2021-2023) - Strategic Advisor:</strong> Marketing area consolidated and mature. Team operating independently.</p>
-                            
-                            <h4>Results</h4>
-                            <ul>
-                                <li>✓ <strong>"Tecsol beat Gastón"</strong> - Brand recognition surpassed founder's personal brand</li>
-                                <li>✓ 6-year trusted advisor relationship</li>
-                                <li>✓ Built sustainable marketing function from zero</li>
-                                <li>✓ Marketing team operating autonomously by engagement end</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Case 5: FoodInn -->
-                <div class="case-card" data-case="5">
-                    <div class="case-header" onclick="toggleCase(5)">
-                        <div class="case-number">05</div>
+                <!-- Case 7: FOODINN -->
+                <div class="case-card" data-case="7">
+                    <div class="case-header" onclick="toggleCase(7)">
+                        <div class="case-number">07</div>
                         <div class="case-header-content">
                             <span class="case-label">FOOD TECH · 2022</span>
                             <h3 class="case-title">FOODINN</h3>
@@ -1083,24 +1214,24 @@
                     </div>
                     <div class="case-content">
                         <div class="case-content-inner">
-                            <p><strong>Fifth-generation food production: frozen, ready-to-eat meals.</strong> 3 co-founders under 30 received government technology innovation grant. Advanced culinary technology, high nutritional quality.</p>
-                            
+                            <p><strong>Fifth-range food production: frozen, ready-to-eat meals.</strong> Three co-founders under 30 with a government technology innovation grant. Advanced culinary technology, high nutritional quality.</p>
+
                             <h4>The Challenge</h4>
-                            <p>Small B2C internet-only operation needing to scale beyond digital model. No defined brand strategy or positioning.</p>
-                            
+                            <p>A small B2C internet-only operation that needed to scale beyond the digital model. No defined brand strategy or positioning.</p>
+
                             <h4>My Scope</h4>
                             <ul>
                                 <li>Complete brand development (naming, visual identity, brand architecture)</li>
                                 <li>Marketing strategic framework</li>
-                                <li>Go-to-market strategy: B2C → multi-channel</li>
+                                <li>Go-to-market strategy: B2C &rarr; multi-channel</li>
                             </ul>
-                            
+
                             <h4>Results</h4>
                             <ul>
-                                <li>✓ <strong>Business model transformation:</strong> B2C online-only → Multi-channel B2C + B2B</li>
-                                <li>✓ B2B expansion: Now in retail points of sale (specialty stores, gyms)</li>
-                                <li>✓ First physical presence: Healthy café inside gym location</li>
-                                <li>✓ Events channel: Sports events partnerships</li>
+                                <li>&#10003; <strong>Business model transformation:</strong> B2C online-only &rarr; multi-channel B2C + B2B</li>
+                                <li>&#10003; B2B expansion: now in retail points of sale (specialty stores, gyms)</li>
+                                <li>&#10003; First physical presence: healthy caf&eacute; inside a gym location</li>
+                                <li>&#10003; Events channel: sports event partnerships</li>
                             </ul>
                         </div>
                     </div>
@@ -1109,66 +1240,63 @@
         </div>
     </section>
 
-    <!-- Client Work -->
+    <!-- Brands & Client Work -->
     <section id="clients">
         <div class="container">
             <div class="section-header">
-                <h2>CLIENT WORK</h2>
-                <p class="section-subtitle">Selected strategic marketing projects with Proteína (2016-2024).</p>
-            </div>
-            
-            <div class="client-section">
-                <h3>TECH & DIGITAL</h3>
-                <div class="client-grid">
-                    <div class="client-card">
-                        <div class="client-name">Widergy</div>
-                        <p class="client-desc">Brand strategy, positioning, visual relaunch. Innovation framework development.</p>
-                    </div>
-                    <div class="client-card">
-                        <div class="client-name">Janis Commerce</div>
-                        <p class="client-desc">Latin America market entry strategy, repositioning, USP development.</p>
-                    </div>
-                </div>
+                <h2>BRANDS &amp;<br>CLIENT WORK</h2>
             </div>
 
-            <div class="client-section">
-                <h3>CONSUMER BRANDS & RETAIL</h3>
-                <div class="client-grid">
-                    <div class="client-card">
-                        <div class="client-name">Burger King</div>
-                        <p class="client-desc">Strategic planning support for Argentina and Chile markets.</p>
-                    </div>
-                    <div class="client-card">
-                        <div class="client-name">Viamo</div>
-                        <p class="client-desc">Footwear brand. Complete brand redesign: strategic repositioning and visual identity refresh.</p>
-                    </div>
-                    <div class="client-card">
-                        <div class="client-name">Karinat</div>
-                        <p class="client-desc">Food brand. Brazil market entry: strategic brand repositioning, communication redesign.</p>
-                    </div>
-                </div>
-            </div>
+            <h3 class="client-section-title" style="font-family: 'Archivo Black', sans-serif; font-size: 2rem; margin-bottom: 1rem;">BRANDS BUILT &amp; REBUILT</h3>
+            <p class="client-block-intro">Eighteen brands created or rebuilt from the ground up, across thirteen industries. Five have full cases above.</p>
 
-            <div class="client-section">
-                <h3>INDUSTRIAL & B2B</h3>
-                <div class="client-grid">
-                    <div class="client-card">
-                        <div class="client-name">Trytech</div>
-                        <p class="client-desc">Industrial products. Brand development, product offering design, brand architecture.</p>
-                    </div>
-                    <div class="client-card">
-                        <div class="client-name">Euro Packaging</div>
-                        <p class="client-desc">Packaging solutions. Commercial strategy development. New brand identity.</p>
-                    </div>
-                    <div class="client-card">
-                        <div class="client-name">Tecnovax</div>
-                        <p class="client-desc">Biopharmaceutical company. Brand design and brand architecture strategy.</p>
-                    </div>
-                    <div class="client-card">
-                        <div class="client-name">Mel</div>
-                        <p class="client-desc">Real estate. Brand architecture and positioning design within business group. Brand refresh.</p>
+                <div class="brand-cat">
+                    <h4>Healthcare &amp; Life Sciences</h4>
+                    <div class="brand-list">
+                        <div class="brand-item"><strong>Alant&eacute;</strong><span>Healthcare services, US. Brand design and website launch. <em>&#8599; see Alumus</em></span></div>
+                        <div class="brand-item"><strong>Tecnovax</strong><span>Animal health biopharmaceutical. Brand design and brand architecture.</span></div>
                     </div>
                 </div>
+                <div class="brand-cat">
+                    <h4>Food &amp; Consumer</h4>
+                    <div class="brand-list">
+                        <div class="brand-item"><strong>FoodInn</strong><span>Fifth-range frozen ready meals. Full brand creation. <em>&#8599; case</em></span></div>
+                        <div class="brand-item"><strong>Karinat Bites</strong><span>Snack line built for export to Brazil.</span></div>
+                        <div class="brand-item"><strong>Viamo</strong><span>Footwear. Strategic repositioning and visual identity refresh.</span></div>
+                        <div class="brand-item"><strong>Go Lite</strong><span>Electric bikes and scooters.</span></div>
+                        <div class="brand-item"><strong>Nuevo Gema</strong><span>Headwear. Brand update plus a new sub-brand, Get Ready.</span></div>
+                        <div class="brand-item"><strong>Humana</strong><span>Buenos Aires' first automated kiosk.</span></div>
+                        <div class="brand-item"><strong>Eva</strong><span>The company behind Humana. Retail automation.</span></div>
+                    </div>
+                </div>
+                <div class="brand-cat">
+                    <h4>Tech &amp; Platforms</h4>
+                    <div class="brand-list">
+                        <div class="brand-item"><strong>Sequence</strong><span>AI video communication platform. <em>&#8599; case</em></span></div>
+                        <div class="brand-item"><strong>Chat-Tonic</strong><span>Conversational AI for enterprise. Creation and later refresh. <em>&#8599; case</em></span></div>
+                        <div class="brand-item"><strong>Tecsol Group</strong><span>B2B IT consultancy. Created 2017, rebuilt 2023. <em>&#8599; case</em></span></div>
+                        <div class="brand-item"><strong>Widergy</strong><span>Software for the energy sector.</span></div>
+                    </div>
+                </div>
+                <div class="brand-cat">
+                    <h4>Industrial, Services &amp; Finance</h4>
+                    <div class="brand-list">
+                        <div class="brand-item"><strong>Europackaging</strong><span>Industrial packaging solutions.</span></div>
+                        <div class="brand-item"><strong>Mandala</strong><span>Logistics, Argentina.</span></div>
+                        <div class="brand-item"><strong>Plenti</strong><span>Soft credit line by Empresur.</span></div>
+                        <div class="brand-item"><strong>City Center</strong><span>Hospitality, events and casino.</span></div>
+                    </div>
+                </div>
+
+            <h3 class="client-section-title" style="font-family: 'Archivo Black', sans-serif; font-size: 2rem; margin: 4rem 0 1rem 0;">STRATEGY &amp; MARKET ENTRY</h3>
+            <p class="client-block-intro">Strategic work beyond brand creation.</p>
+
+            <div class="brand-list">
+                        <div class="brand-item"><strong>Janis Commerce</strong><span>Latin America market entry, repositioning, USP development.</span></div>
+                        <div class="brand-item"><strong>Burger King</strong><span>Strategic planning support, Argentina and Chile.</span></div>
+                        <div class="brand-item"><strong>Karinat</strong><span>Brazil market entry: brand repositioning and communication redesign.</span></div>
+                        <div class="brand-item"><strong>MEL</strong><span>Real estate. Brand architecture and positioning within a business group.</span></div>
+                        <div class="brand-item"><strong>Trytech</strong><span>Industrial products. Product brand architecture and the brands within it, including Genox.</span></div>
             </div>
         </div>
     </section>
@@ -1177,17 +1305,17 @@
     <section id="teaching">
         <div class="container">
             <div class="section-header">
-                <h2>TEACHING &<br>THOUGHT LEADERSHIP</h2>
+                <h2>TEACHING &amp;<br>THOUGHT LEADERSHIP</h2>
             </div>
-            
+
             <div class="teaching-grid">
                 <div class="teaching-card">
                     <h3>MARKETING PROFESSOR</h3>
                     <p class="teaching-institution">Universidad Torcuato Di Tella</p>
                     <p class="teaching-dates">May 2022 - April 2024</p>
                     <ul>
-                        <li>Taught Branding and Planning modules in "Strategic Marketing Management Program"</li>
-                        <li>Program received 2023 excellence award</li>
+                        <li>Taught Branding and Planning modules in the Strategic Marketing Management Program</li>
+                        <li>Program received the 2023 excellence award</li>
                     </ul>
                 </div>
 
@@ -1203,15 +1331,15 @@
             </div>
 
             <div class="recognition-box">
-                <h3>RECOGNITION & EXPERTISE</h3>
+                <h3>RECOGNITION &amp; EXPERTISE</h3>
                 <div class="recognition-grid">
                     <div class="recognition-item">
-                        <h4>BID Podcast Feature</h4>
-                        <p>Inter-American Development Bank - Featured expert on AI, LLM, and conversational technology</p>
+                        <h4>IDB (BID) Podcast Feature</h4>
+                        <p>Inter-American Development Bank &mdash; featured expert on AI, LLMs and conversational technology</p>
                     </div>
                     <div class="recognition-item">
-                        <h4>Industry Awards</h4>
-                        <p>6 International Marketing & Creative Awards • IberCultura Viva Grant Recipient • Early AI/LLM Adoption Pioneer (2018)</p>
+                        <h4>Awards &amp; Grants</h4>
+                        <p>5 international marketing &amp; creative awards &bull; IberCultura Viva international grant &bull; Working in conversational AI since 2018</p>
                     </div>
                 </div>
             </div>
@@ -1223,34 +1351,21 @@
         <div class="container">
             <div class="section-header">
                 <h2>LET'S WORK<br>TOGETHER</h2>
-                <p class="section-subtitle">I partner with B2B tech companies, SaaS platforms, and impact organizations.</p>
+                <p class="section-subtitle">Open to marketing leadership roles and strategic engagements.</p>
             </div>
-            
-            <div class="contact-grid">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <span class="contact-icon">📧</span>
-                        <a href="mailto:orneborrello@gmail.com">orneborrello@gmail.com</a>
-                    </div>
-                    <div class="contact-item">
-                        <span class="contact-icon">💼</span>
-                        <a href="https://linkedin.com/in/ornelaborrello/" target="_blank">linkedin.com/in/ornelaborrello</a>
-                    </div>
-                    <div class="contact-item">
-                        <span class="contact-icon">📍</span>
-                        <span>Buenos Aires, Argentina (Remote/Hybrid)</span>
-                    </div>
-                </div>
 
-                <div>
-                    <h3 style="color: var(--accent-yellow); margin-bottom: 2rem; font-size: 2rem;">SERVICES</h3>
-                    <ul class="services-list">
-                        <li>Fractional CMO / Marketing Leadership</li>
-                        <li>Brand Strategy & Architecture</li>
-                        <li>Go-to-Market Planning</li>
-                        <li>AI-Powered Marketing Operations</li>
-                        <li>Team Building & Mentorship</li>
-                    </ul>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="contact-icon">&#128231;</span>
+                    <a href="mailto:orneborrello@gmail.com">orneborrello@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">&#128188;</span>
+                    <a href="https://linkedin.com/in/ornelaborrello/" target="_blank" rel="noopener">linkedin.com/in/ornelaborrello</a>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">&#128205;</span>
+                    <span>Buenos Aires, Argentina (remote / hybrid)</span>
                 </div>
             </div>
         </div>
